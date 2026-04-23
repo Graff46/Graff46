@@ -2,8 +2,6 @@
 
 Я занимаюсь коммерческой продуктовой веб-разработкой с 2020 года.
 
----
-
 ## 🛠 Технологический стек
 
 <!-- Shields.io бейджи технологий -->
@@ -23,15 +21,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![RESTful API](https://img.shields.io/badge/RESTful_API-6DB33F?style=flat&logo=swagger&logoColor=white)
 
----
-
 ## ⚙️ Мои проекты
 
 - [Движок визуальных новелл](https://github.com/sergey_werk/Vitub_novelle)
 - [Интерактивный рассказ](https://github.com/sergey_werk/Interactive-story)
 - [Экспериментальная библиотека двусторонней привязки данных к DOM объектам](https://github.com/sergey_werk/BOToD)
-
----
 
 ## 📫 Связаться со мной
 
